@@ -488,19 +488,16 @@
         <div class="max-w-7xl mx-auto">
         <nav class="tabs-nav">
             <button id="btn-step-1" onclick="switchStep(1)" class="tab-btn active">
-                <span>01. פרדוקס החומה והגשר</span>
+                <span>01. למה צריך ראוטר?</span>
             </button>
             <button id="btn-step-2" onclick="switchStep(2)" class="tab-btn">
-                <span>02. סוד תתי הממשקים <span class="eng-box text-xs">RoaS</span></span>
+                <span>02. תתי הממשקים <span class="eng-box text-xs">RoaS</span></span>
             </button>
             <button id="btn-step-3" onclick="switchStep(3)" class="tab-btn">
                 <span>03. סימולטור הגשר הלוגי</span>
             </button>
             <button id="btn-step-4" onclick="switchStep(4)" class="tab-btn">
-                <span>04. אתגר איתור התקלות <span class="eng-box text-xs">AI</span></span>
-            </button>
-            <button id="btn-step-5" onclick="switchStep(5)" class="tab-btn">
-                <span>05. דוח ביצועים וסיכום</span>
+                <span>04. מבדק ראוטר על מקל</span>
             </button>
         </nav>
         </div>
@@ -524,7 +521,7 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
                         <div class="lg:col-span-8 space-y-5">
                             <div class="bg-[var(--cream)] border-2 border-[var(--line)] rounded-2xl p-6 text-right">
-                                <h3 class="text-[var(--red-text)] font-extrabold text-xl mb-3">פרדוקס החומה והגשר</h3>
+                                <h3 class="text-[var(--red-text)] font-extrabold text-xl mb-3">למה צריך ראוטר?</h3>
                                 <p class="text-base text-[var(--ink)] leading-relaxed font-medium">
                                     בשיעור 4 בנינו חומות אבטחה מעולות. חילקנו את המתג 
                                     <span class="eng-box text-sm">Switch</span> 
@@ -564,32 +561,11 @@
                             </div>
                         </div>
 
-                        <div class="lg:col-span-4 bg-[var(--paper)] border-2 border-[var(--line)] rounded-2xl p-5 flex flex-col justify-between text-sm font-semibold text-[var(--muted)] space-y-4">
-                            <div class="space-y-4 border-b-2 border-[var(--line)] pb-4">
-                                <div class="flex justify-between items-center">
-                                    <span>שכבת מודל התקשורת:</span>
-                                    <span class="eng-box font-bold text-xs">Layers 7 - 1</span>
-                                </div>
-                                <div class="flex justify-between items-center">
-                                    <span>יחידת מידע:</span>
-                                    <span class="eng-box font-bold text-xs">Data / Segment</span>
-                                </div>
-                                <div class="flex justify-between items-center">
-                                    <span>תפקיד עיקרי:</span>
-                                    <span class="font-bold text-[var(--ink)] text-sm">מקור או יעד</span>
-                                </div>
-                                <div class="flex justify-between items-center">
-                                    <span>מזהה רשת:</span>
-                                    <span class="eng-box font-bold text-xs">IP & Hostname</span>
-                                </div>
-                            </div>
-
-                            <div class="bg-[var(--cream)] p-4 rounded-xl border-2 border-[var(--line)]">
-                                <span class="text-xs font-bold text-[var(--muted)] block mb-1">פרוטוקולי יישום</span>
-                                <span class="eng-box font-extrabold text-xs">HTTP, HTTPS, FTP, DNS</span>
-                            </div>
-                        </div>
-                    </div>
+                        <div class="lg:col-span-4 bg-[var(--paper)] border-2 border-[var(--line)] rounded-2xl p-3 flex flex-col items-center justify-center gap-2">
+<img id="lbThumb" src="https://lh3.googleusercontent.com/d/1HiWoecV_l0hhISnfCdE3U4DQbk026KXI=w2000" alt="תרשים להגדלה" class="w-full rounded-xl cursor-zoom-in" onclick="openImg()" onerror="this.nextElementSibling.classList.remove('hidden')">
+<a class="hidden text-sm font-bold underline" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1HiWoecV_l0hhISnfCdE3U4DQbk026KXI/view">התמונה לא נטענה? פתחו ב-Drive</a>
+<button class="sim-btn btn-ghost" onclick="openImg()">הגדלת התמונה</button></div>
+</div>
 
                     <div class="mt-8 bg-[var(--cream)] border-2 border-[var(--line)] rounded-2xl p-6">
                         <h4 class="text-[var(--red-text)] font-extrabold text-lg mb-3">שאלה אסטרטגית של השותפים</h4>
@@ -614,7 +590,7 @@
                 <div class="bg-[var(--paper)] border-2 border-[var(--line)] rounded-2xl p-6 md:p-8 shadow-sm">
                     <span class="text-[var(--red-text)] text-xs font-extrabold uppercase tracking-wider">תיאוריה חיונית</span>
                     <h2 class="text-2xl font-black text-[var(--ink)] mt-1 mb-4 flex items-center gap-2">
-                        <span>סוד תתי הממשקים</span>
+                        <span>תתי הממשקים</span>
                         <span class="eng-box text-lg">Router on a Stick</span>
                     </h2>
                     
@@ -759,7 +735,7 @@
                 </div>
                 
                 <div class="flex justify-between">
-                    <button onclick="switchStep(1)" class="sim-btn btn-ghost">חזרה לפרדוקס</button>
+                    <button onclick="switchStep(1)" class="sim-btn btn-ghost">חזרה להתחלה</button>
                     <button onclick="switchStep(3)" class="sim-btn btn-primary">לסימולטור הגשר הלוגי</button>
                 </div>
             </div>
@@ -922,97 +898,18 @@
 
                 <div class="flex justify-between">
                     <button onclick="switchStep(2)" class="sim-btn btn-ghost">חזרה להסבר</button>
-                    <button onclick="switchStep(4)" class="sim-btn btn-primary">המשך לאתגר ה-AI</button>
+                    <button onclick="switchStep(4)" class="sim-btn btn-primary">המשך למבדק</button>
                 </div>
             </div>
 
-            <!-- STEP 4 -->
-            <div id="step-4" class="step-container space-y-6 hidden">
-                <div class="bg-[var(--paper)] border-2 border-[var(--line)] rounded-2xl p-6 md:p-8 shadow-sm">
-                    <div class="flex justify-between items-start flex-wrap gap-4 border-b-2 border-[var(--line)] pb-4">
-                        <div>
-                            <span class="bg-[var(--cream)] border border-[var(--line)] text-xs px-3 py-1 rounded-full font-extrabold uppercase">אתגר פתרון תקלות AI</span>
-                            <h2 class="text-2xl font-black text-[var(--ink)] mt-2">לחקור את אסף: למה הפינג לא עובד?</h2>
-                            <p class="text-[var(--muted)] text-sm font-semibold mt-1">
-                                אסף, טכנאי זוטר במחלקה שלך, הגדיר תשתית <span class="eng-box text-xs">Router on a Stick</span> בקמפוס אבל התקשורת מתה. חקור אותו בשאלות בצ'אט כדי למצוא את המחדל!
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mt-6">
-                        <div class="md:col-span-4 bg-[var(--cream)] p-6 rounded-2xl border-2 border-[var(--line)] space-y-4 text-center">
-                            <div class="w-16 h-16 bg-[var(--paper)] border-2 border-[var(--red)] rounded-full flex items-center justify-center mx-auto text-2xl shadow-sm">
-                                🙇‍♂️
-                            </div>
-                            <div>
-                                <h3 class="font-extrabold text-[var(--ink)] text-base">אסף</h3>
-                                <p class="text-xs text-[var(--muted)] font-bold mt-2">"אני בטוח ב-100% שהגדרתי את ה-dot1Q וה-IP הנכונים בתתי-הממשקים!"</p>
-                            </div>
-                        </div>
-
-                        <div class="md:col-span-8 bg-[var(--paper)] border-2 border-[var(--line)] rounded-2xl flex flex-col h-[400px] overflow-hidden">
-                            <div id="chat-messages" class="flex-grow overflow-y-auto p-4 space-y-3 flex flex-col">
-                                <div class="bg-[var(--cream)] p-4 rounded-xl border border-[var(--line)] max-w-[85%] self-start text-sm text-[var(--ink)] shadow-sm font-semibold">
-                                    <span class="text-xs font-black text-[var(--red)] block mb-1 code-font">ASAF_JUNIOR_ADMIN</span>
-                                    היי! הגדרתי את הממשקים G0/0.10 ו-G0/0.20 אבל הפינג נכשל. מה לדעתך כדאי לבדוק?
-                                </div>
-                            </div>
-                            
-                            <div class="p-3 border-t-2 border-[var(--line)] bg-[var(--cream)] flex gap-2">
-                                <input type="text" id="chat-input" onkeypress="handleChatKey(event)" placeholder="שאל את אסף שאלה..." class="flex-grow bg-[var(--paper)] text-[var(--ink)] font-bold border-2 border-[var(--line)] rounded-xl px-4 py-2.5 text-xs focus:outline-none focus:border-[var(--red)]">
-                                <button onclick="sendChatMessage()" class="sim-btn btn-primary text-xs px-5">שלח</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="flex justify-between">
-                    <button onclick="switchStep(3)" class="sim-btn btn-ghost">חזרה למעבדה</button>
-                    <button id="btn-to-step-5" onclick="switchStep(5)" class="sim-btn btn-primary disabled:opacity-40" disabled>עבור לדוח סיום המשימה</button>
-                </div>
-            </div>
-
-            <!-- STEP 5 -->
-            <div id="step-5" class="step-container space-y-6 hidden">
-                <div class="bg-[var(--paper)] border-2 border-[var(--line)] rounded-2xl p-6 md:p-8 shadow-sm">
-                    <span class="text-[var(--red-text)] text-xs font-extrabold uppercase tracking-wider">משוב עמיתים וסגירת דוח</span>
-                    <h2 class="text-2xl font-black text-[var(--ink)] mt-1 mb-4 flex items-center gap-2">
-                        <span>תעודת מהנדס</span>
-                        <span class="eng-box text-lg">Inter-VLAN</span>
-                        <span>שלך מוכנה!</span>
-                    </h2>
-                    
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-[var(--cream)] p-6 rounded-2xl border-2 border-[var(--line)] space-y-4">
-                            <h3 class="font-extrabold text-[var(--ink)] text-base">רפלקציה עצמית למורה</h3>
-                            <div class="space-y-4">
-                                <div>
-                                    <label class="block text-xs font-extrabold text-[var(--muted)] mb-1">מדוע תתי-ממשקים לא יעבדו אם הממשק הפיזי כבוי?</label>
-                                    <textarea id="reflection-q1" class="w-full bg-[var(--paper)] border-2 border-[var(--line)] rounded-xl p-3 text-xs text-[var(--ink)] font-semibold" rows="3" placeholder="הסבר בקצרה..."></textarea>
-                                </div>
-                                <div>
-                                    <label class="block text-xs font-extrabold text-[var(--muted)] mb-1">מה חשיבות פקודת encapsulation dot1Q?</label>
-                                    <textarea id="reflection-q2" class="w-full bg-[var(--paper)] border-2 border-[var(--line)] rounded-xl p-3 text-xs text-[var(--ink)] font-semibold" rows="3" placeholder="הסבר בקצרה..."></textarea>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="bg-[var(--cream)] p-6 rounded-2xl border-2 border-[var(--line)] flex flex-col justify-between">
-                            <div>
-                                <h3 class="font-extrabold text-[var(--ink)] text-base mb-1">שתף הצלחה עם החברים</h3>
-                                <div class="bg-[var(--paper)] p-4 rounded-xl border-2 border-[var(--line)] code-font text-xs flex justify-between items-center text-[var(--term)] font-bold shadow-sm my-3">
-                                    <span id="share-code">NET-ACAD-CLASS7-PENDING</span>
-                                    <button onclick="copyShareCode()" class="sim-btn btn-ghost text-xs py-1 px-3">העתק</button>
-                                </div>
-                            </div>
-
-                            <button onclick="exportTeacherReport()" class="sim-btn btn-primary w-full py-3">ייצא דוח מסכם למורה</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </section>
+            <div id="step-4" class="step-container space-y-4 hidden">
+<div class="sim-card flex flex-wrap justify-between items-center gap-3"><div><h2 class="text-xl font-bold">מבדק: ראוטר על מקל</h2><p class="text-sm text-[var(--muted)]">20 שאלות, בחרו תשובה אחת בכל שאלה.</p></div>
+<button class="sim-btn btn-dark" id="teacherBtn" onclick="teacher()">כניסת מורה</button>
+<div id="passBox" class="hidden w-full flex gap-2"><input type="password" id="passIn" placeholder="סיסמה" class="border-2 border-[var(--line)] rounded-xl px-3 py-2 bg-[var(--paper)]" onkeydown="if(event.key==='Enter')checkPass()"><button class="sim-btn btn-primary" onclick="checkPass()">כניסה</button><span id="passMsg" class="text-sm font-bold text-[var(--red-text)] self-center"></span></div></div>
+<div id="quizList" class="space-y-4"></div>
+<div class="sim-card flex flex-wrap items-center gap-3"><button class="sim-btn btn-primary" onclick="grade()">בדקו את הציון</button><button class="sim-btn btn-ghost" onclick="buildQuiz()">התחלה מחדש</button><b id="score"></b></div>
+</div>
+</section>
     </main>
 
     <!-- FOOTER -->
@@ -1047,7 +944,7 @@
         }
 
         function switchStep(stepNum) {
-            for (let i = 1; i <= 5; i++) {
+            for (let i = 1; i <= 4; i++) {
                 document.getElementById(`step-${i}`).classList.add('hidden');
                 const btn = document.getElementById(`btn-step-${i}`);
                 if (btn) btn.classList.remove('active');
@@ -1417,5 +1314,49 @@
             svg.dataset.focus = svg.dataset.focus === v ? '' : v;
         }
     </script>
+<div id="lb" style="display:none;position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);flex-direction:column">
+<div class="flex justify-center gap-2 p-3"><button class="sim-btn btn-ghost" style="background:#fff;color:#000" onclick="setZoom(zoom+.25)">הגדלה +</button><button class="sim-btn btn-ghost" style="background:#fff;color:#000" onclick="setZoom(zoom-.25)">הקטנה −</button><button class="sim-btn btn-primary" onclick="closeImg()">סגירה ✕</button></div>
+<div style="flex:1;overflow:auto;direction:ltr;text-align:center"><img id="lbImg" src="https://lh3.googleusercontent.com/d/1HiWoecV_l0hhISnfCdE3U4DQbk026KXI=w2000" alt="תרשים מוגדל" style="width:90%;max-width:none;display:inline-block"></div></div>
+<script>
+const QUIZ=[["מה פירוש \"ראוטר על מקל\"?", "ניתוב בין VLAN-ים דרך ממשק פיזי אחד", "ראוטר שמותקן על עמוד", "מתג בלי כבלים", "רשת אלחוטית בלבד"], ["מה זה VLAN?", "רשת לוגית נפרדת בתוך המתג", "סוג של כבל", "כתובת פיזית של מחשב", "תוכנת אנטי וירוס"], ["האם מחשבים ב-VLAN שונים מדברים בלי ניתוב?", "לא", "כן, תמיד", "כן, אם הם על אותו מתג", "רק בלילה"], ["איזה התקן מנתב בין ה-VLAN-ים בשיטה זו?", "ראוטר", "Hub", "מדפסת", "מודם טלפוני"], ["באיזו שכבה במודל OSI עובד ניתוב?", "שכבה 3", "שכבה 1", "שכבה 2", "שכבה 7"], ["איזה קו מחבר בין המתג לראוטר?", "Trunk", "Access", "Console", "USB"], ["מה זה תת-ממשק?", "חלוקה לוגית של ממשק פיזי", "כבל נוסף", "יציאת חשמל", "מתג קטן"], ["איזה שם מתאים לתת-ממשק?", "G0/0.10", "G0/0:PC", "VLAN.exe", "192.168.10"], ["איזה תקן מתייג מסגרות ב-Trunk?", "802.1Q", "802.11", "HTTP", "DNS"], ["מהו שער ברירת המחדל של מחשב ב-VLAN 10?", "כתובת ה-IP של תת-הממשק של VLAN 10", "כתובת ה-IP של המחשב", "כתובת ה-MAC של המתג", "כתובת שרת ה-DNS"], ["איזו פקודה משייכת תת-ממשק ל-VLAN 20?", "encapsulation dot1Q 20", "switchport access vlan 20", "vlan router 20", "ip vlan 20"], ["איזו פקודה מדליקה את הממשק הפיזי?", "no shutdown", "power on", "enable port", "start"], ["איזו פקודה מגדירה Trunk במתג?", "switchport mode trunk", "switchport mode access", "trunk on router", "ip trunk"], ["איזו פקודה נותנת כתובת לתת-ממשק?", "ip address", "mac address", "set ip", "hostname"], ["מה מגדירים קודם בתת-ממשק?", "encapsulation dot1Q", "ip address", "ping", "copy run start"], ["מה משתנה כשהראוטר מעביר חבילה בין VLAN-ים?", "כתובות ה-MAC ותג ה-VLAN", "כתובת ה-IP של המקור", "תוכן ההודעה", "שם המחשב"], ["מה יקרה אם ה-Trunk לא מוגדר במתג?", "הניתוב בין ה-VLAN-ים לא יעבוד כראוי", "הרשת תהיה מהירה יותר", "כל המחשבים יקבלו אותו IP", "הראוטר יהפוך למתג"], ["מה החיסרון העיקרי של ראוטר על מקל?", "כל התעבורה בין ה-VLAN-ים עוברת בקישור אחד", "צריך כבל לכל מחשב", "אין אפשרות לחלק ל-VLAN", "אי אפשר להשתמש ב-IP"], ["איזו פקודה מציגה את מצב הממשקים בקצרה?", "show ip interface brief", "show vlan color", "list ports", "ping all"], ["מחשבים באותו VLAN ובאותה רשת צריכים ראוטר כדי לדבר?", "לא, המתג מספיק", "כן, תמיד", "כן, שני ראוטרים", "רק עם DNS"]];
+let isTeacher=false;
+function buildQuiz(){
+  document.getElementById('score').textContent='';
+  document.getElementById('quizList').innerHTML=QUIZ.map((q,n)=>{
+    const opts=q.slice(1).map((t,k)=>[t,k]), r=(n*3+1)%4;
+    const rot=opts.slice(r).concat(opts.slice(0,r));
+    return `<fieldset class="sim-card"><legend class="sr-only">שאלה ${n+1}</legend><p class="font-bold mb-3">${n+1}. ${q[0]} <span class="text-xs text-[var(--muted)]">(${n<10?'בסיס':'בינוני'})</span></p><div class="grid md:grid-cols-2 gap-2">`+
+    rot.map(([t,k])=>`<label class="flex gap-2 items-center border-2 border-[var(--line)] rounded-xl p-3 cursor-pointer" data-ok="${k===0?1:0}"><input type="radio" name="q${n}" value="${k}"><bdi>${t}</bdi></label>`).join('')+'</div></fieldset>';
+  }).join('');
+  mark();
+}
+function mark(){
+  document.querySelectorAll('#quizList [data-ok="1"]').forEach(l=>{
+    l.style.borderColor=isTeacher?'#16a34a':''; l.style.background=isTeacher?'rgba(22,163,74,.18)':'';
+  });
+}
+function teacher(){
+  if(isTeacher){isTeacher=false;document.getElementById('teacherBtn').textContent='כניסת מורה';mark();return;}
+  document.getElementById('passBox').classList.toggle('hidden');document.getElementById('passIn').focus();
+}
+function checkPass(){
+  const i=document.getElementById('passIn'),m=document.getElementById('passMsg');
+  if(i.value!=='sahar'){m.textContent='סיסמה שגויה';return;}
+  isTeacher=true;i.value='';m.textContent='';document.getElementById('passBox').classList.add('hidden');
+  document.getElementById('teacherBtn').textContent='יציאה ממצב מורה';mark();
+}
+function grade(){
+  const c=document.querySelectorAll('#quizList input:checked');
+  const ok=[...c].filter(x=>x.value==='0').length;
+  document.getElementById('score').textContent=`ענית על ${c.length} מתוך 20. תשובות נכונות: ${ok} (ציון ${ok*5})`;
+}
+buildQuiz();
+
+let zoom=1;
+function setZoom(z){zoom=Math.min(4,Math.max(.5,z));document.getElementById('lbImg').style.width=zoom*90+'%';}
+function openImg(){document.getElementById('lb').style.display='flex';setZoom(1);}
+function closeImg(){document.getElementById('lb').style.display='none';}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeImg();});
+</script>
 </body>
 </html>
